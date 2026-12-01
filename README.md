@@ -14,4 +14,8 @@ Built an interactive sustainability dashboard with calculated CO2e estimates, ca
 ## Interview topics
 Derived state, input validation, unit-aware calculations, aggregation, accessible progress bars and client-side persistence.
 
-Deployment verification pending; independent browser tests pending.
+## Deployment
+- Production: https://carbonledger-henna.vercel.app/
+- Source: https://github.com/Darshan-88/carbonledger
+
+Vercel confirmed production READY with an assigned production alias. Developer footer links verified in committed source. Independent public HTTP, browser interaction and responsive layout tests remain pending.
